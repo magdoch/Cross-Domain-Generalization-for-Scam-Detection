@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Datasets
+data/raw/
+data/processed/
+
+# Saved models
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
