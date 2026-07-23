@@ -7,3 +7,5 @@ wordcloud
 tqdm
 joblib
 jupyter
+lightgbm
+ipykernel
