@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,pr_auc
+Weighted DistilBERT,0.9727,0.8662,0.6522,0.75,0.6977,0.9594,0.761
