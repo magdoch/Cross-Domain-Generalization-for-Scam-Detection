@@ -1,0 +1,6 @@
+metric,value
+In-domain job-scam F1,0.6274509803921569
+Mean external-domain F1,0.13545153080721836
+Median external-domain F1,0.062498557548062494
+Best external-domain F1,0.328125
+Best external domain,phishing
