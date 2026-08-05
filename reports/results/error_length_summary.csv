@@ -1,0 +1,5 @@
+result_type,records,median_words,mean_words,mean_probability
+True Negative,1357,162.0,185.769,0.027
+False Positive,12,109.5,121.75,0.737
+False Negative,19,111.0,151.105,0.124
+True Positive,41,131.0,206.902,0.915

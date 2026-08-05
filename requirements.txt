@@ -10,3 +10,4 @@ jupyter
 lightgbm
 ipykernel
 optuna
+shap
