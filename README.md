@@ -267,6 +267,3 @@ Dataset usage remains subject to the original DIFrauD terms.
 
 ---
 
-Хочеш, я можу також:
-- зробити коротшу “executive” версію (для LinkedIn / резюме),
-- або ще більш технічну версію з акцентом на методологію.
