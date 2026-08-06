@@ -179,7 +179,7 @@ The deployed demo includes:
 - Verification checklist  
 - Downloadable result  
 - Session history  
-- English / Ukrainian interface  
+- English interface  
 - Mobile-friendly layout  
 - Explicit model limitations
 
