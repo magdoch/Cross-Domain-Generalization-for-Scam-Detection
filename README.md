@@ -99,7 +99,7 @@ The model-selection pipeline uses the job scam training and validation data. The
 
 ---
 
-## 🧠 Machine Learning Pipeline
+## Machine Learning Pipeline
 
 ```mermaid
 flowchart TD
