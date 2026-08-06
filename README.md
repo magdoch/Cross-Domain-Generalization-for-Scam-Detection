@@ -2,11 +2,6 @@
 
 ### Cross-Domain Generalization for Scam Detection using NLP and Machine Learning
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://cross-domain-generalization-for-scam-detection.streamlit.app/)
-[![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![LightGBM](https://img.shields.io/badge/LightGBM-4.7.0-02569B)](https://lightgbm.readthedocs.io/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](#license)
 
 > Can a text classification model trained on one type of deception generalize to completely different deception-related domains?
 
@@ -73,7 +68,7 @@ This suggests that the primary problem is not simply unknown vocabulary. Instead
 
 ---
 
-## 📚 Dataset
+##  Dataset
 
 The project uses the **DIFrauD** benchmark, which contains binary text-classification datasets from seven deception-related domains.
 
@@ -136,7 +131,7 @@ The workflow includes:
 
 ---
 
-## 📊 Exploratory Data Analysis
+##  Exploratory Data Analysis
 
 The EDA was performed across all seven domains and covered:
 
@@ -164,7 +159,7 @@ The job scam domain is particularly imbalanced, with deceptive examples represen
 
 ---
 
-## 🧹 Preprocessing
+## Preprocessing
 
 The preprocessing pipeline for the job scam domain includes:
 
@@ -188,7 +183,7 @@ The final production pipeline was trained on **12,856 job scam records** from th
 
 ---
 
-## 📏 Evaluation Strategy
+##  Evaluation Strategy
 
 The primary metric is the **F1 score for the deceptive class**.
 
@@ -220,7 +215,7 @@ The test sets were not used to select the final model.
 
 ---
 
-## 🤖 Model Comparison
+##  Model Comparison
 
 The following results were obtained on the job scam validation set.
 
@@ -241,7 +236,7 @@ The DistilBERT model produced higher recall but did not outperform the tuned cla
 
 ---
 
-## ⚙️ Hyperparameter Tuning
+##  Hyperparameter Tuning
 
 LightGBM was optimized with **Optuna** using stratified cross-validation.
 
@@ -262,7 +257,7 @@ The tuned model improved validation F1 from **0.708** to **0.726**.
 
 ---
 
-## 🌐 Cross-Domain Evaluation
+##  Cross-Domain Evaluation
 
 After model selection, the final pipeline was trained on the available cleaned job scam development data and evaluated on the predefined test split of every domain.
 
@@ -286,7 +281,7 @@ Across most external domains, recall collapses. The model predicts only a small 
 
 ---
 
-## 🧪 Vocabulary Coverage vs Performance
+## Vocabulary Coverage vs Performance
 
 The project also measured how much of each domain's text was represented in the final job scam TF-IDF vocabulary.
 
@@ -308,7 +303,7 @@ The model often recognizes individual words but has learned the wrong relationsh
 
 ---
 
-## 🔎 Explainability and Error Analysis
+## Explainability and Error Analysis
 
 The final LightGBM model was analyzed using:
 
@@ -347,7 +342,7 @@ SHAP explanations were used to distinguish:
 
 ---
 
-## 🖥️ Streamlit Application
+##  Streamlit Application
 
 The deployed application provides a user-friendly interface for job advertisement analysis.
 
@@ -371,7 +366,7 @@ The warning-pattern section is explicitly separated from the ML prediction. It p
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 Cross-Domain-Generalization-for-Scam-Detection/
@@ -414,63 +409,8 @@ Cross-Domain-Generalization-for-Scam-Detection/
 
 ---
 
-## 🛠️ Installation
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/magdoch/Cross-Domain-Generalization-for-Scam-Detection.git
-cd Cross-Domain-Generalization-for-Scam-Detection
-```
-
-### 2. Create a virtual environment
-
-```bash
-python3 -m venv .venv
-```
-
-Activate it on macOS or Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Activate it on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-### 3. Install dependencies
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-### 4. Run the application
-
-Because the repository contains a local directory named `streamlit`, use the executable from the virtual environment:
-
-```bash
-./.venv/bin/streamlit run streamlit/app.py
-```
-
-On Windows:
-
-```bash
-.venv\Scripts\streamlit.exe run streamlit/app.py
-```
-
-The application will normally be available at:
-
-```text
-http://localhost:8501
-```
-
----
-
-## 🧰 Technology Stack
+##  Technology Stack
 
 - Python
 - pandas
@@ -492,7 +432,7 @@ http://localhost:8501
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - The final model was trained only on the job scam domain.
 - The job scam dataset contains a very small deceptive class.
@@ -505,7 +445,7 @@ http://localhost:8501
 
 ---
 
-## 🔮 Future Work
+##  Future Work
 
 Potential extensions include:
 
@@ -526,7 +466,7 @@ Potential extensions include:
 
 ---
 
-## 💼 Portfolio Summary
+##  Summary
 
 This project demonstrates:
 
@@ -549,17 +489,6 @@ The main contribution is showing, measuring, and explaining the boundaries of th
 
 ---
 
-## 👤 Author
-
-**Mariia Soroka**
-
-QA Analyst transitioning into Data Science and Machine Learning.
-
-- GitHub: [magdoch](https://github.com/magdoch)
-- Project repository: [Cross-Domain Generalization for Scam Detection](https://github.com/magdoch/Cross-Domain-Generalization-for-Scam-Detection)
-- Live application: [CrossGuard AI](https://cross-domain-generalization-for-scam-detection.streamlit.app/)
-
----
 
 ## License
 
