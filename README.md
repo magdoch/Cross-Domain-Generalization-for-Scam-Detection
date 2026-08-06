@@ -224,7 +224,7 @@ Cross-Domain-Generalization-for-Scam-Detection/
 └── requirements.txt
 ```
 ---
-##Installation
+### Installation
 
 ### 1. Clone the repository
 
