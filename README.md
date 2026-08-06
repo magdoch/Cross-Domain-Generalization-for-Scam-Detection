@@ -186,11 +186,12 @@ The deployed demo includes:
 
 ---
 ### Repository Structure
+```text
 Cross-Domain-Generalization-for-Scam-Detection/
 │
 ├── data/
-│   ├── raw/                  # Original DIFrauD domain files
-│   └── processed/            # Cleaned job-scam data
+│   ├── raw/
+│   └── processed/
 │
 ├── models/
 │   └── final_lightgbm_pipeline.joblib
@@ -209,11 +210,11 @@ Cross-Domain-Generalization-for-Scam-Detection/
 │   └── results/
 │       ├── cross_domain_test_results.csv
 │       ├── cross_domain_summary.csv
-│       ├── cross_domain_prediction_rates.csv
+│       ├── cross_domain_prediction_ratios.csv
 │       ├── cross_domain_vocabulary_coverage.csv
 │       └── cross_domain_coverage_performance.csv
 │
-├── src/                      # Reusable helper functions
+├── src/
 │
 ├── streamlit/
 │   ├── app.py
