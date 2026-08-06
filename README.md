@@ -9,7 +9,7 @@ CrossGuard AI is an end-to-end NLP and machine learning project that investigate
 
 The main model is trained exclusively on job scam data and evaluated both in-domain and on six previously unseen domains: phishing, SMS, fake news, political statements, product reviews, and Twitter rumours.
 
-## 🚀 Live Demo
+##  Live Demo
 
 Try the deployed job scam detector:
 
@@ -29,7 +29,7 @@ The application allows users to:
 
 ---
 
-## 🎯 Project Motivation
+## Project Motivation
 
 Most text classification projects train and test a model on data from the same source.
 
@@ -43,7 +43,7 @@ The objective is not only to achieve strong in-domain performance, but also to i
 
 ---
 
-## 🔍 Key Findings
+##  Key Findings
 
 The final tuned TF-IDF + LightGBM model achieved:
 
