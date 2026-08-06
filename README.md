@@ -224,7 +224,60 @@ Cross-Domain-Generalization-for-Scam-Detection/
 └── requirements.txt
 ```
 ---
+##Installation
 
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/magdoch/Cross-Domain-Generalization-for-Scam-Detection.git
+cd Cross-Domain-Generalization-for-Scam-Detection
+```
+
+### 2. Create a virtual environment
+
+```bash
+python3 -m venv .venv
+```
+
+Activate it on macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the application
+
+Because the repository contains a local directory named `streamlit`, use the executable from the virtual environment:
+
+```bash
+./.venv/bin/streamlit run streamlit/app.py
+```
+
+On Windows:
+
+```bash
+.venv\Scripts\streamlit.exe run streamlit/app.py
+```
+
+The application will normally be available at:
+
+```text
+http://localhost:8501
+```
+---
 
 ### Limitations
 
